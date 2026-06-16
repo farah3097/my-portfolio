@@ -1,0 +1,5 @@
+I built an AI voice agent that automates customer interactions by using speech-to-text to understand spoken input, an LLM to process requests and determine the user's intent, and text-to-speech to generate natural voice responses. The agent can answer common questions, collect customer information, qualify leads, schedule appointments, and integrate with external systems through APIs. Its goal is to reduce manual workload, improve response times, and provide a smooth, conversational experience while automating routine business processes.\
+https://farahkhaled3097.app.n8n.cloud/workflow/LTO9764fRCKeBmwJ
+https://agent.retellai.com/orb/agent_e50dc677a63e2c1c7fd2bd00d0?token=da36269cca08ed196b82ac8e895a31cb
+https://preview--clinic-voice-dash.lovable.app/calls
+thats the n8n workflow , voice agent and dashboard associated with the whole systewm 
